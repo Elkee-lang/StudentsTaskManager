@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Task Manager</title>
+
+  <link rel="stylesheet" href="Students.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>📝 Student Task Manager</h1>
+	<div class="task-stats">
+  <div>
+    <span>Total</span>
+    <strong id="totalTasks">0</strong>
+  </div>
+
+  <div>
+    <span>Completed</span>
+    <strong id="completedTasks">0</strong>
+  </div>
+
+  <div>
+    <span>Remaining</span>
+    <strong id="remainingTasks">0</strong>
+  </div>
+</div>
+
+    <div class="task-input">
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="Enter a new task"
+      >
+
+      <button id="addTaskButton">Add Task</button>
+    </div>
+
+    <ul id="taskList">
+      <!-- Tasks will appear here -->
+    </ul>
+  </div>
+
+  <script src="Student.js"></script>
+</body>
+</html>
